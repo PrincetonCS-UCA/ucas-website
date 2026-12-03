@@ -1065,30 +1065,31 @@ COS 445: Economics and Computation
 
 For description and past ratings, see course page on [Princeton Courses](https://www.princetoncourses.com/course/1264012095)
 
-_Supervised by Prof. Marcel Dall'Agnol and Prof. Mark Braverman (Spring 2026)_
+_Supervised by Prof. Marcel Dall'Agnol and Prof. Matt Weinberg (Spring 2027)_
 
-_Team communication: Email + a course Slack_
+_Team communication: Email_
 
 **Description:**
 
-The COS445 grader will provide feedback on student assignments using a live 1on1
+The COS445 grader will provide feedback on student assignments using a live 1-on-1
 grading format. Instead of traditional asynchronous grading, the grader will meet with each student for 30-minute sessions to review their assignment solutions, provide feedback, and help students develop a deeper understanding of the material.
 
-Each grader will be assigned less than 10 students and will meet with each
-student once per week throughout the semester.
+Each grader will be assigned fewer than 10 students and will meet with each
+student once a week throughout the semester.
 
-Given that this is a novel grading format, questions can be directed
-to Marcel (`dallagnol@cs.princeton.edu`) via email.
+Questions can be directed
+to the instructors (`cos445staff.lists.cs.princeton.edu`) via email.
 
-Additionally, 1-3 UCAs can volunteer to be the "_Strategy Design Czar(s)_". The Strategy Design Czars are responsible for maintaining the codebase for strategy design assignments. This role requires significant independence in comparison to the 1on1 role, but would be fun for students who enjoyed the strategy designs more than the PSets. If you are interested in this, you should email Marcel (`dallagnol@princeton.edu`) to discuss.
+Additionally, 1-2 UCAs can volunteer to be the "_Strategy Design Czar(s)_". The Strategy Design Czars are responsible for maintaining the codebase for strategy design assignments. This role requires significant independence in comparison to the 1-on-1 role, but would be fun for students who enjoyed the strategy designs more than the PSets. If you are interested in this, you should email the instructors (`cos445staff.lists.cs.princeton.edu`) to discuss.
 
 **Responsibilities:**
 
-- Attend a meeting on 1on1 expectations and guidelines (~1 hour, once at the start of the semester)
-- Prepare for 1on1s by reading assignment and solutions (~1 hour per assignment)
+- Attend a meeting on 1-on-1 expectations and guidelines (~1 hour, once at the start of the semester)
+- Prepare for 1-on-1s by reading assignment and solutions (~1 hour per assignment)
 - Hold 30-minute grading meetings with assigned students (<5 hours per assignment, <10 students total)
+- Attend a weekly 30-min staff meeting
 
-- _[For Strategy Design Czars only]_ There is a codebase for strategy designs on github that, afaik, is complete, bug-free, etc. However, every SD still requires an initialization (TigerFile submission needs to be set up for every SD, sample files need to be uploaded for students, files need to be downloaded from TigerFile), and a run (some submissions have bugs and will crash the execution, you'll need to figure out which ones and edit/remove them, etc.). You will also be responsible for answering any questions about the coding portion of the SDs (because Marcel may not know the answer). This requires more independence than a typical UCA role, because this has always been designed/maintained by UCAs (there is a detailed SD czar onboarding document, and previous years' czars are often happy to answer quick questions).
+- _[For Strategy Design Czars only]_ There is a codebase for strategy designs on github that, to the best of our knowledge, is complete, bug-free, etc. However, every SD still requires an initialization (TigerFile submission needs to be set up for every SD, sample files need to be uploaded for students, files need to be downloaded from TigerFile), and a run (some submissions have bugs and will crash the execution, you'll need to figure out which ones and edit/remove them, etc.). You will also be responsible for answering any questions about the coding portion of the SDs (because the instructors may not know the answer). This requires more independence than a typical UCA role, because this has always been designed/maintained by UCAs (there is a detailed SD czar onboarding document, and previous years' czars are often happy to answer quick questions).
 
 - _[For Strategy Design Czars only]_ You are free to do more interesting things with the SD codebase, if that interests you. For example, you are free to add more 'check submitted files' test cases so that there's fewer buggy submissions, write more efficient code, write new 'staff solutions', or develop any new infrastructure that you think would be beneficial. But this is entirely optional--your 'responsibility' is just to make sure that SD files are uploaded in a timely fashion, and grades are computed in a timely fashion as well.
 
