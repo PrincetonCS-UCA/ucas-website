@@ -1071,6 +1071,12 @@ _Team communication: Email_
 
 **Description:**
 
+In COS445 the job of the “grader” is closer to a “coach” than a grader.
+For more information, see coaching section in the [course information sheet](https://www.cs.princeton.edu/courses/archive/spring26/cos445/files/infosheet.pdf)
+from its last iteration.
+
+Given that this is a novel grading format, questions can be directed to the instructors (`cos445staff@lists.cs.princeton.edu`) via email.
+
 The COS445 grader will provide feedback on student assignments using a live 1-on-1
 grading format. Instead of traditional asynchronous grading, the grader will meet with each student for 30-minute sessions to review their assignment solutions, provide feedback, and help students develop a deeper understanding of the material.
 
@@ -1078,9 +1084,9 @@ Each grader will be assigned fewer than 10 students and will meet with each
 student once a week throughout the semester.
 
 Questions can be directed
-to the instructors (`cos445staff.lists.cs.princeton.edu`) via email.
+to the instructors (`cos445staff@lists.cs.princeton.edu`) via email.
 
-Additionally, 1-2 UCAs can volunteer to be the "_Strategy Design Czar(s)_". The Strategy Design Czars are responsible for maintaining the codebase for strategy design assignments. This role requires significant independence in comparison to the 1-on-1 role, but would be fun for students who enjoyed the strategy designs more than the PSets. If you are interested in this, you should email the instructors (`cos445staff.lists.cs.princeton.edu`) to discuss.
+Additionally, 1-2 UCAs can volunteer to be the "_Strategy Design Czar(s)_". The Strategy Design Czars are responsible for maintaining the codebase for strategy design assignments. This role requires significant independence in comparison to the 1-on-1 role, but would be fun for students who enjoyed the strategy designs more than the PSets. If you are interested in this, you should email the instructors (`cos445staff@lists.cs.princeton.edu`) to discuss.
 
 **Responsibilities:**
 
