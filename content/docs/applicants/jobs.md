@@ -1083,9 +1083,6 @@ grading format. Instead of traditional asynchronous grading, the grader will mee
 Each grader will be assigned fewer than 10 students and will meet with each
 student once a week throughout the semester.
 
-Questions can be directed
-to the instructors (`cos445staff@lists.cs.princeton.edu`) via email.
-
 Additionally, 1-2 UCAs can volunteer to be the "_Strategy Design Czar(s)_". The Strategy Design Czars are responsible for maintaining the codebase for strategy design assignments. This role requires significant independence in comparison to the 1-on-1 role, but would be fun for students who enjoyed the strategy designs more than the PSets. If you are interested in this, you should email the instructors (`cos445staff@lists.cs.princeton.edu`) to discuss.
 
 **Responsibilities:**
