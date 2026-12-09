@@ -793,7 +793,6 @@ This position involves helping students with the course assignments and projects
 - Must pass an interview 
 
 
-
 <!--
 *****************************************************************
 COS 417: Operating Systems
@@ -802,26 +801,25 @@ COS 417: Operating Systems
 
 ## COS 417 Operating Systems
 
-For description, see course page on [Princeton Courses](http://www.cs.princeton.edu/courses/archive/spring2025/cos417/).
+For description, see course page on [Princeton Courses](https://www.cs.princeton.edu/courses/archive/spring26/cos417/index.md.html).
 
-_Supervised by Supervised by Prof. Amit A. Levy and Prof. Mae Milano (Spring 2025)_
+_Supervised by Supervised by Prof. Mae Milano and Prof. Kevin Alarcón Negy (Spring 2027)_
 
-_Team communication: matrix, with email digest_
+_Team communication: Slack and email.
 
 **Description:**
-As a TA for COS 417, you will provide students with hands-on support for the programming projects, and answer general student questions about material either digitally or via office hours.  You may be called upon to help grade.
+As a TA for COS 417, you will be called upon to help grade assignments and provide helpful feedback to students.
 
-**Responsibilities (6.5 hrs/week:)**
-- 4 hours of office hours, scheduled in two-hour chunks
-- 1 hour of online question-answering
-occasional responsibilities
-- grading, scheduled in a 4-hour chunk based on TA availability
+**Responsibilities (2 hrs/week:)**
+- Occasional grading meetings to discuss rubrics.
+- Asynchronous assignment grading.
 
 **Requirements:**
 
-- Must have prior experience as a UCA (in any course),
-- Must be ECE or COS majors,
-- Must pass an interview
+- Must have have taken COS 417 before and earned a B or better (students not satisfying this requirement will be considered on a case-by-case basis).
+- Must be reliable (i.e., accomplish agreed-upon tasks by deadline).
+- Must communicate with staff promptly, clearly, and professionally.
+
 
 <!--
 *****************************************************************
