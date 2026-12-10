@@ -479,9 +479,9 @@ As a LabTA for COS 316 you will provide students with support working on our cha
 
 For description and past ratings, see course page on [Princeton Courses](https://www.princetoncourses.com/course/1234014294).
 
-**Note:** This semester, we will be hiring for two main kinds of UCA positions (Grader and Lab TA). If you're interested in both, please apply for both positions.
+**Note:** This semester, we will be hiring for three main kinds of UCA positions (Head UCA, Grader and Precept assistants). If you're interested in multiple of these, please apply for whatever positions you're interested in. 
 
-_Supervised by Prof. Vikram Ramaswamy (Fall 2026)_
+_Supervised by Profs. Ruth Fong and Vikram Ramaswamy (Spring 2027)_
 
 _Team communication: Slack_
 
@@ -489,13 +489,14 @@ _Team communication: Slack_
 
 **Description:**
 
-You will be part of the team that grades our weekly assignments, which typically alternate between a written homework (_i.e._ pen-and-paper pset) and a programming assignment (_i.e._ IPython notebook). Typically, you will grade one problem or sub-program most weeks according to a rubric as well as handle regrade requests for your problem.
+You will be part of the team that grades our biweekly written assignments and  reflections, and the programming labs. These are mainly graded for completeness, rather than correctness. Typically, you will grade roughly a third to a half of the submissions. You will also assist in grading 5 biweekly quizzes. 
 
-**Application:** Make sure to fill out our supplementary Google form (https://forms.gle/4DzjvT6aBSK45PCe8) as well as the regular UCA application form.
+**Application:** Make sure to fill out our supplementary  [Google form](https://forms.gle/h57gUzrPsjDzCncr7) as well as the regular UCA application form.
 
-**Responsibilities (~6 hrs/week):**
+**Responsibilities (~5-6 hrs on weeks assignments are due):**
 
-- Grade asynchronously one problem or sub-problem (~5 hours/week) for the entire class (weekly grading period starts Thursday 6:30pm and is due Tuesdays EOD for Fall 2026)
+- Grade asynchronously roughly a third to a half of submissions for completeness for written homework, reflections, and programming labs.
+- Grade asynchronously 1-2 questions per quiz.
 
 **Requirements:**
 
@@ -507,21 +508,49 @@ You will be part of the team that grades our weekly assignments, which typically
 
 - Prior experience as a UCA (in any course), preferably as a grader
 
-### Lab TA position
+
+### Head UCA position
+
+**Description**
+You will manage the grading for all written homework and programming labs. You will also help with grading the quizzes. The role will also include managing other aspects of the course including the code walkthrough scheduling, Ed and Gradescope posts for assignments. 
+
+**Application:** Make sure to fill out our supplementary  [Google form](https://forms.gle/h57gUzrPsjDzCncr7) as well as the regular UCA application form.
+
+**Responsibilities (~5-6 hrs on weeks assignments are due):**
+
+- Attend and actively participate in 1-hour, in-person staff meeting each week (Mon 4:30-5:30pm for Spring 2027)
+- Manage grading for all assignments
+- Grade asynchronously 1 - 2 problems on the quiz
+- Help with course administration. 
+
+**Requirements:**
+
+- Having taken COS 324 and received a A- or better
+
+- Strong written communication skills
+
+**Preferred:**
+
+- Prior experience as a UCA (in any course).
+
+### Precept assistant position
 
 **Description:**
 
-You will host a weekly 2-hour problem solving session (with the option to host more) to help students get unstuck on our weekly assignments, and potentially offering feedback on previous assignments. These will be in-person by default (virtual sessions will be approved on a case-by-case basis, primarily to help staff unpopular times). We aim to provide most of our problem solving sessions Saturday to Tuesday, before the Wednesday assignment deadline.
+You will assist a preceptor in a twice-a-week precept, working in a small group setting. You will also host a weekly office hours for 2 hours a week (with the option to host more) to help students get unstuck on our weekly assignments. These will be in-person by default (virtual sessions will be approved on a case-by-case basis, primarily to help staff unpopular times). We aim to provide most of our office hours between Saturday to Tuesday, before the Tuesday night assignment deadline.
 
-**Application:** Make sure to fill out our supplementary Google form (https://forms.gle/4DzjvT6aBSK45PCe8) as well as the regular UCA application form.
+**Application:** Make sure to fill out our supplementary [Google form](https://forms.gle/h57gUzrPsjDzCncr7) as well as the regular UCA application form.
 
-**Responsibilities (~5-7 hrs/week):**
+**Responsibilities (~7-8 hrs/week):**
 
-- Attend and actively participate in 1-hour, in-person staff meeting each week (Mon 4:30-5:30pm for Fall 2025)
+- Attend and actively participate in 1-hour, in-person staff meeting each week (Mon 4:30-5:30pm for Spring 2027)
 
 - Prep for hosting office hours each week (i.e. do assignment yourself, ~2 hours/week)
 
 - Host a 2-hour office hour block each week (can host up to 4 hours of weekly office hours).
+- Prepare for precept each week (~ 1 hour/week)
+- Assist in precepts on Tuesdays and Thursdays (2 hours / week)
+  
 
 **Requirements:**
 
@@ -532,30 +561,6 @@ You will host a weekly 2-hour problem solving session (with the option to host m
 **Preferred:**
 
 - Prior experience as a UCA (in any course), preferably as a Lab TA
-
-### Course Development TA position
-
-_Supervised by Prof. Ruth Fong (Fall 2026)_
-
-_Team communication: Slack_
-
-**Description:**
-
-You will work closely with Prof. Fong and other COS 324 instructors to help revamp the COS 324 curriculum. 
-
-**Application:** Make sure to fill out our supplementary Google form (TODO) as well as the regular UCA application form.
-
-**Responsibilities (~10 hrs/week):**
-
-- Weekly meeting with Prof. Fong (to be scheduled)
-
-**Requirements:**
-
-- Took COS 324 and received a B+ or better
-
-**Preferred:**
-
-- Prior experience as a COS 324 UCA (or UCA of any course) strongly preferred
 
 
 <!--
