@@ -112,7 +112,7 @@ For description and past ratings, see course page on [Princeton Courses](https:/
 
 ### UCA position
 
-_Supervised by Prof. Maryam Hedayati (Fall 2026)_
+_Supervised by Prof. Maryam Hedayati (Spring 2027)_
 
 _Team communication: Slack ([central COS UCA Slack]({{< ref "/docs/employees/slack" >}}): `#126-grading`)_
 
@@ -149,7 +149,7 @@ design.
 <!--
 ### Precept Assistant position
 
-_Supervised by Prof. Alan Kaplan (Spring 2025)_
+_Supervised by Prof. Alan Kaplan (Fall 2025)_
 
 _Team communication: Slack ([central COS UCA Slack]({{< ref "/docs/employees/slack" >}}): `#126-precept-assistants`)_
 
@@ -211,7 +211,7 @@ Before applying to this position, please confirm you are available for at least 
 
 ### Raspberry Pi Precept Assistant position
 
-_Supervised by Prof. Alan Kaplan (Fall 2026)_
+_Supervised by Prof. Maryam Hedayati (Spring 2027)_
 
 _Team communication: Slack ([central COS UCA Slack]({{< ref "/docs/employees/slack" >}}): `#126-precept-assistants`)_
 
@@ -241,7 +241,7 @@ A PA may also be hired as a grader or as a COS Lab TA.
 
 - Must be able to effectively assist and communicate with a diverse group of students
   
-- Before applying to this position, please confirm you are available for Tuesday/Thursday 1:20-2:40pm (P13) precept.
+- Before applying to this position, please confirm you are available for Tuesday/Thursday 10:40am--12pm (P14) precept.
 
 <!--
 From (Ruth Fong): https://bit.ly/126AssistantsS22
