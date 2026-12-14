@@ -291,13 +291,13 @@ _Team communication: Slack ([central COS UCA Slack]({{< ref "/docs/employees/sla
 
 **Description:**
 
-The COS 217 grader evaluates COS 217 assignment transcripts and code to grade and provide high-quality, supportive feedback on students' submissions. In past semesters, grading has been done via codePost using primarily pre-defined rubric notes and deductions. With that tool's decommissioning, we are exploring new options for the fall, but still intend for the process to be similar.
+The COS 217 grader evaluates COS 217 assignment transcripts and code to grade and provide high-quality, supportive feedback on students' submissions. In past semesters, grading has been done via codePost using primarily pre-defined rubric notes and deductions. With that tool's decommissioning, we are using GradeScope this semester, but the process will be similar.
 
 **Responsibilities (~3-5 hours/week):**
 
-- Attend weekly grader meeting ~1 hour per week (likely to be Thursdays 5:15-~6:00pm). During weeks an assignment is due, this meeting will refresh your memory of that assignment, describe common errors, and review the rubric to prepare for grading. During weeks between assignment due dates, this meeting may serve as a grading session to do some synchronous grading and get questions answered.
+- Attend weekly grader Zoom meeting ~1 hour per week (Thursdays 5:15-~6:15pm). During weeks an assignment is due, this meeting will refresh your memory of that assignment, describe common errors, and review the rubric to prepare for grading. During weeks between assignment due dates, this meeting may serve as a grading session to do some synchronous grading and get questions answered.
 
-- Grade 5-10 submissions asynchronously. Typically this accounts for the hours shown above, though some assignments may grade faster or slower than others.
+- Grade 5-10 submissions asynchronously. Each week, you will be paired with another grader to spot check each other's graded assignments. Typically this accounts for the hours shown above, though some assignments may grade faster or slower than others. 
 
 **Requirements:**
 
