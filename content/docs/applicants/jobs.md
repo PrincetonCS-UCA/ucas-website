@@ -1147,10 +1147,38 @@ Students will assist the class AI’s in scoring assignments and speaker reflect
 
 - Any applicant will be interviewed by the course staff prior to hire and we would like to see a writing sample.
 
+<!--
+**************************
+COS 460: AI Safety and Alignment
+**************************
+--->
 
+## COS 460: AI Safety and Alignment
 
+For description and past ratings, see course page on [Princeton Courses](https://registrar.princeton.edu/course-offerings/course-details?term=1274&courseid=018490)
 
+_Supervised by Prof. Elad Hazan (Spring 2027)_
 
+_Team communication: Course Slack_
+
+**Description:**
+
+Undergraduate TA for AI Safety and Alignment, must be knowledgeable about the research area.
+
+**Responsibilities (~5 hrs/week):**
+
+- Undergrad-staffed Office Hours,
+- Helping run "precepts" (class time that is supervised),
+- Misc. non-managerial tasks in your course
+- Attend weekly meeting 1h/week to discuss progress in the course,
+- update literature, review student projects and assist them as necessary 
+
+**Requirements:**
+
+- Research experience in AI safety and alignment
+- Must be COS or ORFE/MAT majors,
+- Must pass an interview
+  
 <!--
 **************************
 COS 461: Computer Networks
